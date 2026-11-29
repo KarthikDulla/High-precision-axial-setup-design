@@ -75,7 +75,3 @@ images/      Section views
 - The frame rests on its flat bottom face, and the table or motor mount is assumed to clear the bottom shaft end.
 - The bearing and the wave spring are simple stand-in models in the CAD.
 - No finite element analysis and no physical test yet.
-
-## Author
-
-Karthik Dulla**
